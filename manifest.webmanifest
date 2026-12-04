@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "Bira Mahzenim",
+  "short_name": "Bira Mahzenim",
+  "description": "Ev biracıları için demleme takip uygulaması (Türkçe / İngilizce).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c222d",
+  "theme_color": "#e67e22",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": [
+    "lifestyle",
+    "food",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
