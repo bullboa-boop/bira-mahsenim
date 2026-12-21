@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "tr.biram.app",
+    "sha256_cert_fingerprints": ["D5:5D:04:75:53:17:E4:96:BF:19:70:A7:16:3C:E8:3F:D0:5E:4F:1E:83:B2:96:8E:EC:9D:51:B0:36:89:02:0C"]
+  }
+}]
